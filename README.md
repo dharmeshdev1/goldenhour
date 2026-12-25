@@ -17,17 +17,17 @@ Binance on 29 October 2026, which the FBI attributes to North Korea's TraderTrai
 [Architecture](docs/architecture.md)
 
 <!-- NUMBERS -->
-**The Binance case, from chain data, as of 2026-12-21** (the [live site](https://dharmeshdev1.github.io/goldenhour/) updates every five minutes):
+**The Binance case, from chain data, as of 2026-12-25** (the [live site](https://dharmeshdev1.github.io/goldenhour/) updates every five minutes):
 
 | | |
 | --- | --- |
 | Stolen, verified on-chain | $6.29 billion of the $6.43 billion reported, in 262 transfers from 11 Binance wallets |
 | Frozen by issuers, read from their contracts | $2.58 billion |
-| Still held at trail addresses | $1.10 billion across 1,340 addresses |
+| Still held at trail addresses | $1.19 billion across 1,350 addresses |
 | Moved out to services | $1.62 billion |
 | Stablecoins swapped out of reach before a freeze | $729 million |
 | First freeze | minute 56 (Tether freezes the first trail address on Ethereum) |
-| Trail | 9,486 addresses on 5 chains, 201,636 transfers followed |
+| Trail | 9,484 addresses on 5 chains, 203,231 transfers followed |
 <!-- /NUMBERS -->
 
 ## What it does
